@@ -1,1 +1,524 @@
-/* css */
+/* Style CSS Native (Tanpa Framework) - Sistem Pengaduan Mahasiswa */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    padding: 24px 0 40px;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Header & Navigasi (Flexbox) */
+header {
+    background-color: #1e3a8a;
+    color: #fff;
+    padding: 14px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo:hover {
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #e2e8f0;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    text-decoration: none;
+}
+
+header .btn {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+header .btn-outline {
+    background-color: transparent;
+    border: 1px solid #cbd5e1;
+    color: #fff;
+}
+
+/* Hero Sederhana */
+.hero {
+    background-color: #fff;
+    border: 1px solid #dce1e8;
+    border-radius: 6px;
+    padding: 28px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 24px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #555;
+    margin-bottom: 18px;
+    max-width: 700px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Kartu & Layout */
+.card {
+    background-color: #fff;
+    border: 1px solid #dce1e8;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card h1,
+.card h2 {
+    font-size: 18px;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.page-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.page-top h1 {
+    font-size: 22px;
+    color: #1e3a8a;
+}
+
+.top-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Statistik (CSS Grid) */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    background-color: #fff;
+    border: 1px solid #dce1e8;
+    border-left: 4px solid #1e3a8a;
+    border-radius: 6px;
+    padding: 14px 16px;
+}
+
+.stat-box.pending {
+    border-left-color: #d97706;
+}
+
+.stat-box.diproses {
+    border-left-color: #2563eb;
+}
+
+.stat-box.selesai {
+    border-left-color: #16a34a;
+}
+
+.stat-box span {
+    display: block;
+    color: #666;
+    font-size: 13px;
+}
+
+.stat-box strong {
+    font-size: 24px;
+    color: #222;
+}
+
+/* Layout 2 Kolom (Halaman Kategori) */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 18px;
+    align-items: start;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #1d4ed8;
+    color: #fff;
+    border: 1px solid #1d4ed8;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #1e40af;
+    text-decoration: none;
+}
+
+.btn-outline {
+    background-color: #fff;
+    color: #1d4ed8;
+    border: 1px solid #1d4ed8;
+}
+
+.btn-outline:hover {
+    background-color: #eff6ff;
+}
+
+.btn-danger {
+    background-color: #dc2626;
+    border-color: #dc2626;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #b91c1c;
+}
+
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* Formulir */
+.auth-box {
+    max-width: 420px;
+    margin: 20px auto;
+}
+
+.form-box {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.hint {
+    display: block;
+    color: #666;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.auth-link {
+    margin-top: 14px;
+    text-align: center;
+}
+
+.demo-info {
+    margin-top: 16px;
+    padding: 10px 12px;
+    background-color: #f8fafc;
+    border: 1px solid #dce1e8;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #444;
+}
+
+.demo-info p {
+    margin-top: 4px;
+}
+
+.demo-info code {
+    background-color: #e2e8f0;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-family: Consolas, monospace;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 18px 0;
+}
+
+/* Filter & Pencarian (Flexbox) */
+.filter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.filter-form input {
+    flex: 1 1 220px;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+}
+
+.filter-form select {
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+/* Tabel */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+table th,
+table td {
+    border: 1px solid #dce1e8;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+table thead th {
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.small-text {
+    margin-top: 4px;
+    color: #444;
+    font-size: 13px;
+}
+
+.meta-text {
+    color: #666;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.tanggapan-text {
+    margin-top: 6px;
+    font-size: 13px;
+    background-color: #f8fafc;
+    border-left: 3px solid #1d4ed8;
+    padding: 6px 8px;
+}
+
+.aksi-col {
+    white-space: nowrap;
+}
+
+.aksi-col .btn {
+    margin-right: 4px;
+    margin-bottom: 4px;
+}
+
+/* Gambar Upload */
+.thumb {
+    width: 70px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.thumb-lg {
+    max-width: 220px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Badge Status */
+.badge {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.badge-diproses {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.badge-selesai {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Alert */
+.alert {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin-bottom: 14px;
+}
+
+.alert-success {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.alert-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* Footer */
+footer {
+    background-color: #fff;
+    border-top: 1px solid #dce1e8;
+    padding: 14px 0;
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+}
+
+/* Responsif (Media Queries) */
+@media (max-width: 768px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .filter-form input,
+    .filter-form select,
+    .filter-form .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 18px;
+    }
+
+    .hero h1 {
+        font-size: 20px;
+    }
+}
